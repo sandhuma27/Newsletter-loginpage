@@ -1,0 +1,101 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  border-style: none;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgb(194, 245, 245);
+}
+.img {
+  background-image: url("./img1.webp");
+  background-size: contain;
+  height: 100%;
+  width: 100%;
+  border-radius: 10px 0 0 10px;
+}
+.container {
+  display: flex;
+  height: 430px;
+  width: 650px;
+  display: flex;
+  border-radius: 20px;
+  background-color: azure;
+}
+.card form {
+  margin: 10px;
+  padding: 20px;
+  display: flex;
+  height: 400px;
+  width: 300px;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 10px;
+}
+h2,
+p {
+  display: flex;
+  color: rgb(42, 42, 43);
+}
+
+input,
+button {
+  height: 40px;
+  width: 300px;
+  padding: 10px;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: rgb(159, 157, 157);
+  border-width: 1px;
+}
+button {
+  background-color: rgb(31, 145, 238);
+}
+input:hover {
+  background-color: gainsboro;
+  border: 2px solid black;
+  border-color: gray;
+}
+button:hover {
+  background-color: rgb(124, 124, 245);
+  color: azure;
+  border-color: gray;
+}
+@media (max-width: 600px) {
+  .container,
+  .card {
+    padding: 20px 15px;
+    max-width: 90%;
+    flex-wrap: wrap;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+    width: auto;
+  }
+  input,
+  button {
+    font-size: 14px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+  .img {
+   background-image: url("./img1.webp");
+   background-repeat: no-repeat;
+   background-size: cover;
+   height: 250px;
+   width: 400px;
+   margin-top: 150px;
+   border-radius: 20px;
+  }
+}
